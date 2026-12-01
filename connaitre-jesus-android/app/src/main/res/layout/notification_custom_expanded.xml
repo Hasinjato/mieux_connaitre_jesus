@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <!-- Header avec Leading Icon et Trailing Icon -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Leading Icon -->
+        <ImageView
+            android:id="@+id/notification_leading_icon"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:contentDescription="Icône de méditation"
+            android:src="@drawable/ic_notification_leading" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/notification_app_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CONNAÎTRE JÉSUS • MÉDITATION DU JOUR"
+                android:textColor="#566E3D"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/notification_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="Titre de la méditation"
+                android:textColor="#0C4767"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Trailing Icon -->
+        <ImageView
+            android:id="@+id/notification_trailing_icon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="Lire"
+            android:src="@drawable/ic_arrow_forward" />
+    </LinearLayout>
+
+    <!-- Verset Biblique Stylisé -->
+    <TextView
+        android:id="@+id/notification_verse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="#150C4767"
+        android:ellipsize="end"
+        android:maxLines="3"
+        android:padding="10dp"
+        android:text="« Le verset biblique du jour pour nourrir votre esprit... »"
+        android:textColor="#193325"
+        android:textSize="13sp"
+        android:textStyle="italic" />
+
+    <!-- Référence et Appel à l'action -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/notification_reference"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Référence biblique"
+            android:textColor="#FA7921"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>

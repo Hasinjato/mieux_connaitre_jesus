@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:gravity="center_vertical"
+              android:orientation="horizontal"
+              android:padding="5dp" android:baselineAligned="false" android:rotationX="10" android:rotation="0"
+>
+
+    <!-- Leading Icon -->
+
+    <!-- Text Content -->
+    <ImageView
+            android:id="@+id/notification_leading_icon"
+            android:layout_width="49dp"
+            android:layout_height="37dp"
+            android:contentDescription="Icône de méditation"
+            android:src="@drawable/ic_notification_leading"/>
+    <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+        <TextView
+                android:id="@+id/notification_app_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CONNAÎTRE JÉSUS"
+                android:textColor="#566E3D"
+                android:textSize="11sp"
+                android:textStyle="bold"/>
+
+        <TextView
+                android:id="@+id/notification_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Titre de la méditation"
+                android:textColor="#0C4767"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+
+        <TextView
+                android:id="@+id/notification_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Verset biblique du jour..."
+                android:textColor="#3D4D44"
+                android:textSize="12sp"/>
+    </LinearLayout>
+
+    <!-- Trailing Action Icon -->
+    <ImageView
+            android:id="@+id/notification_trailing_icon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="Lire la méditation"
+            android:src="@drawable/ic_arrow_forward"/>
+
+</LinearLayout>

@@ -1,0 +1,21 @@
+<resources>
+    <!-- Palette Spirituelle « Connaitre Jesus » - Contraste UI/UX Haute Lisibilité -->
+    <color name="primary_deep_blue">#0C4767</color>
+    <color name="secondary_olive">#566E3D</color>
+    <color name="accent_radiant_orange">#FA7921</color>
+    <color name="accent_gold_olive">#B9A44C</color>
+    <color name="accent_bright_amber">#FE9920</color>
+
+    <!-- Surfaces et fonds mode clair -->
+    <color name="bg_light_cream">#FAF8F5</color>
+    <color name="surface_light">#F3EFE9</color>
+    <color name="text_primary_light">#0C2533</color>
+    <color name="text_secondary_light">#435548</color>
+
+    <!-- Surfaces et fonds mode sombre -->
+    <color name="bg_dark">#07151E</color>
+    <color name="surface_dark">#0D222F</color>
+    <color name="card_dark">#132B3A</color>
+    <color name="text_primary_dark">#F0F4F8</color>
+    <color name="text_secondary_dark">#ADC1CE</color>
+</resources>

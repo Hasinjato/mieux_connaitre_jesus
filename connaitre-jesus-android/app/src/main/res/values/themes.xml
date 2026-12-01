@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ConnaitreJesus" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_light_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/bg_light_cream</item>
+    </style>
+</resources>

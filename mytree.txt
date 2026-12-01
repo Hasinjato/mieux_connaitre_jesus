@@ -1,0 +1,32 @@
+.
+├── connaitre-jesus-android
+│   ├── app
+│   │   ├── build.gradle.kts
+│   │   └── src
+│   │       ├── main
+│   │       │   ├── AndroidManifest.xml
+│   │       │   ├── assets
+│   │       │   ├── java
+│   │       │   └── res
+│   │       └── test
+│   │           └── java
+│   ├── build
+│   │   └── reports
+│   │       └── problems
+│   │           └── problems-report.html
+│   ├── build.gradle.kts
+│   ├── gradle
+│   │   ├── libs.versions.toml
+│   │   └── wrapper
+│   │       ├── gradle-wrapper.jar
+│   │       └── gradle-wrapper.properties
+│   ├── gradle.properties
+│   ├── gradlew
+│   ├── gradlew.bat
+│   ├── local.properties
+│   └── settings.gradle.kts
+├── guide.md
+├── mytree.txt
+└── ouvrez-le-tresor-android-project.zip
+
+15 directories, 15 files

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permissions pour les notifications et alarmes -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name="mg.sakaaiza.connaitrejesus.ConnaitreJesusApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ConnaitreJesus">
+
+        <!-- Activité Principale -->
+        <activity
+            android:name="mg.sakaaiza.connaitrejesus.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.ConnaitreJesus">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Deep link pour ouvrir une méditation précise depuis la notification ou le widget -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:host="meditation"
+                    android:scheme="connaitrejesus" />
+            </intent-filter>
+        </activity>
+
+        <!-- Récepteur pour le rappel quotidien par AlarmManager -->
+        <receiver
+            android:name="mg.sakaaiza.connaitrejesus.alarms.DailyReminderReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Récepteur pour reprogrammer l'alarme après redémarrage ou changement de fuseau horaire -->
+        <receiver
+            android:name="mg.sakaaiza.connaitrejesus.alarms.BootReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- App Widget natif sur l'écran d'accueil : Format Compact (2x2 / 3x2) -->
+        <receiver
+            android:name="mg.sakaaiza.connaitrejesus.widget.DailyWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_compact_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="mg.sakaaiza.connaitrejesus.ACTION_REFRESH_WIDGET" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/daily_widget_info" />
+        </receiver>
+
+        <!-- App Widget natif sur l'écran d'accueil : Format Grand (4x3) -->
+        <receiver
+            android:name="mg.sakaaiza.connaitrejesus.widget.DailyWidgetLargeProvider"
+            android:exported="true"
+            android:label="@string/widget_large_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="mg.sakaaiza.connaitrejesus.ACTION_REFRESH_WIDGET" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/daily_widget_large_info" />
+        </receiver>
+
+    </application>
+
+</manifest>

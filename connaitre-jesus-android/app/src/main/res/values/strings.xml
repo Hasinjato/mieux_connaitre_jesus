@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Connaitre Jesus</string>
+    <string name="widget_name">Verset du Jour - Connaitre Jesus</string>
+    <string name="widget_description">Affiche la méditation et le verset biblique du jour sur votre écran d\'accueil</string>
+    <string name="widget_compact_name">Connaitre Jesus (Verset - Petit)</string>
+    <string name="widget_compact_desc">Verset biblique et référence du jour au format compact (2x2 ou 3x2)</string>
+    <string name="widget_large_name">Connaitre Jesus (Méditation - Grand)</string>
+    <string name="widget_large_desc">Méditation spirituelle, verset et extrait du jour au grand format (4x3)</string>
+    <string name="channel_reminder_name">Rappels de méditation</string>
+    <string name="channel_reminder_desc">Notifications quotidiennes pour lire la réflexion spirituelle du jour</string>
+    <string name="notification_title">Votre réflexion du jour vous attend</string>
+    <string name="notification_action_read">Lire la méditation</string>
+</resources>
