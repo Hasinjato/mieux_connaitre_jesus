@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-night-950 text-parchment font-sans antialiased;
+  transition: background-color 300ms ease, color 300ms ease;
+}
+
+::selection {
+  @apply bg-gold-400 text-night-950;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ornament::before,
+.ornament::after {
+  content: '';
+  display: inline-block;
+  width: 48px;
+  height: 1px;
+  vertical-align: middle;
+  background: linear-gradient(to right, transparent, theme('colors.gold.500'), transparent);
+}
+.ornament::after {
+  margin-left: 12px;
+}
+.ornament::before {
+  margin-right: 12px;
+}
+
+html[data-theme='light'] body {
+  background-color: #f4efe7;
+  color: #16252c;
+}
+
+html[data-theme='light'] [class*='bg-night-950'],
+html[data-theme='light'] [class*='bg-night-900'],
+html[data-theme='light'] [class*='bg-night-800'],
+html[data-theme='light'] [class*='bg-night-700'],
+html[data-theme='light'] [class*='bg-night-600'] {
+  background-color: rgba(255, 252, 246, 0.82) !important;
+}
+
+html[data-theme='light'] [class*='from-night-800'] {
+  --tw-gradient-from: #fffdf8 var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: #eee7dc var(--tw-gradient-to-position) !important;
+}
+
+html[data-theme='light'] [class*='to-night-950'] {
+  --tw-gradient-to: #eee7dc var(--tw-gradient-to-position) !important;
+}
+
+html[data-theme='light'] [class*='text-parchment'] {
+  color: #26383f !important;
+}
+
+html[data-theme='light'] [class*='border-white'] {
+  border-color: rgba(25, 47, 56, 0.14) !important;
+}
+
+html[data-theme='light'] [class*='bg-white'] {
+  background-color: rgba(25, 47, 56, 0.055) !important;
+}
+
+html[data-theme='light'] [class*='shadow-black'] {
+  --tw-shadow-color: rgba(34, 45, 48, 0.14) !important;
+}
+
+html[data-theme='light'] header[class*='bg-night-950'] {
+  background-color: rgba(244, 239, 231, 0.92) !important;
+}
